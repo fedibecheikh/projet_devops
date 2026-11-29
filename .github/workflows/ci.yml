@@ -139,3 +139,5 @@ jobs:
         run: |
           CID="$(docker compose --env-file .env.deploy -f compose.staging.yaml ps -q api)"
           docker inspect --format '{{ index .Config.Labels "version" }}' "$CID"
+
+# ci pipeline
