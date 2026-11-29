@@ -86,3 +86,5 @@ fi
 
 echo "[SUCCES] contrÃ´les validÃ©s"
 exit 0
+
+# vérification: contrôle projet
