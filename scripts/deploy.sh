@@ -49,3 +49,5 @@ printf '%s\n' "$TAG" > .deployed-version
 CID="$("${COMPOSE[@]}" ps -q api)"
 VERSION="$(docker inspect --format '{{ index .Config.Labels "version" }}' "$CID")"
 echo "[OK] version en service : $TAG (label de l'image : $VERSION)"
+
+# staging deploy
