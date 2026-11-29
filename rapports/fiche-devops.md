@@ -61,3 +61,5 @@ Aucune reconstruction : on change uniquement le tag de l'image tirée de GHCR. L
 - **Matrice de versions** : job `test` exécuté sur Node 20 et Node 22.
 - **Protection de la branche `main`** : PR obligatoire + checks obligatoires (à configurer dans GitHub Settings → Branches).
 - **Déploiement automatique sur tag** : job `deploy-staging` (désactivé par défaut via `DEPLOY_ENABLED`, runner self-hosted, secret `STAGING_POSTGRES_PASSWORD`).
+
+<!-- tests/docs -->
